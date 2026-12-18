@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 400" width="1280" height="400" role="img" aria-label="AutoStep: macro and auto-clicker for Android">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0F1115"/><stop offset="1" stop-color="#1b2347"/></linearGradient>
+    <linearGradient id="tx" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#9db3ff"/><stop offset="1" stop-color="#6C8CFF"/></linearGradient>
+    <radialGradient id="glow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#6C8CFF" stop-opacity=".35"/><stop offset="1" stop-color="#6C8CFF" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="1280" height="400" rx="24" fill="url(#bg)"/>
+  <circle cx="230" cy="200" r="190" fill="url(#glow)"/>
+  <g transform="translate(110 80)">
+    <circle cx="120" cy="120" r="104" fill="#6C8CFF"/>
+    <path d="M96 78L96 162L168 120z" fill="#FFFFFF"/>
+    <circle cx="120" cy="120" r="118" fill="none" stroke="#6C8CFF" stroke-width="3" opacity=".5"/>
+    <circle cx="120" cy="120" r="136" fill="none" stroke="#6C8CFF" stroke-width="2" opacity=".25"/>
+  </g>
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif">
+    <text x="420" y="196" font-size="112" font-weight="800" fill="url(#tx)">AutoStep</text>
+    <text x="424" y="252" font-size="32" font-weight="600" fill="#EDEFF4">Macro and auto-clicker for Android</text>
+    <text x="424" y="300" font-size="24" fill="#9AA3B2">Tap · Random tap · Hold · Swipe · Keys · Text · Wait</text>
+  </g>
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="22" font-weight="700">
+    <rect x="424" y="326" width="136" height="42" rx="21" fill="#2FBF71"/><text x="492" y="355" text-anchor="middle" fill="#fff">No root</text>
+    <rect x="574" y="326" width="136" height="42" rx="21" fill="#252A33"/><text x="642" y="355" text-anchor="middle" fill="#EDEFF4">No ads</text>
+    <rect x="724" y="326" width="236" height="42" rx="21" fill="#252A33"/><text x="842" y="355" text-anchor="middle" fill="#EDEFF4">No internet access</text>
+  </g>
+  <g stroke="#6C8CFF" fill="none" stroke-width="4" opacity=".55"><circle cx="1130" cy="110" r="14"/><circle cx="1130" cy="110" r="32" opacity=".5"/><circle cx="1130" cy="110" r="52" opacity=".25"/><path d="M1040 340Q1110 290 1190 340" stroke-dasharray="2 12" stroke-linecap="round"/><path d="M1182 328l14 14-20 4z" fill="#6C8CFF"/></g>
+</svg>

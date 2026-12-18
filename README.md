@@ -1,29 +1,35 @@
-# AutoStep
+<p align="center"><img src="docs/banner.svg" alt="AutoStep" width="100%"></p>
 
-**A free, open-source macro / auto-clicker for Android.** Record taps, random taps, holds (even "forever"),
-swipes and keyboard key presses, then replay them step by step on top of any app or game - with a floating
-control panel. No root. No ads. No internet permission.
+<p align="center">
+<a href="LICENSE"><img alt="License" src="https://img.shields.io/badge/license-Apache%202.0-blue?style=for-the-badge"></a>
+<img alt="Android 8.0+" src="https://img.shields.io/badge/Android-8.0%2B-3DDC84?style=for-the-badge&logo=android&logoColor=white">
+<img alt="Kotlin" src="https://img.shields.io/badge/Kotlin-1.9-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white">
+<img alt="Version" src="https://img.shields.io/badge/version-1.1.0-6C8CFF?style=for-the-badge">
+<img alt="No internet permission" src="https://img.shields.io/badge/internet-none-2FBF71?style=for-the-badge">
+</p>
+<p align="center">
+<a href="https://github.com/Kijanggoreng/AutoStep/actions/workflows/build.yml"><img alt="Build" src="https://img.shields.io/github/actions/workflow/status/Kijanggoreng/AutoStep/build.yml?style=flat-square&label=build"></a>
+<a href="https://github.com/Kijanggoreng/AutoStep/releases"><img alt="Downloads" src="https://img.shields.io/github/downloads/Kijanggoreng/AutoStep/total?style=flat-square&label=downloads"></a>
+<a href="https://github.com/Kijanggoreng/AutoStep/stargazers"><img alt="Stars" src="https://img.shields.io/github/stars/Kijanggoreng/AutoStep?style=flat-square"></a>
+<a href="#donation"><img alt="Donate BTC" src="https://img.shields.io/badge/donate-BTC-f7931a?style=flat-square&logo=bitcoin&logoColor=white"></a>
+</p>
+
+<p align="center"><b>Free, open-source macro and auto-clicker for Android.</b><br>
+Record taps, random taps, holds, swipes and key presses, then replay them on top of any app or game<br>with a floating control panel. No root. No ads. No internet permission.</p>
+
+<p align="center"><a href="https://github.com/Kijanggoreng/AutoStep/releases"><b>Download the APK</b></a> · <a href="#features">Features</a> · <a href="#first-time-setup-2-minutes">Setup</a> · <a href="#how-to-use">How to use</a> · <a href="#privacy-and-permissions">Privacy</a> · <a href="#donation">Donate</a></p>
+
+<p align="center"><img src="docs/preview.svg" alt="AutoStep home screen and floating panel (UI preview)" width="720"></p>
+<p align="center"><sub>UI preview, drawn from the app's own layout and colors.</sub></p>
 
 > **Heads-up:** automating games can break their rules and get your account banned. Use it on things you are
 > allowed to automate, and at your own risk.
 
----
+## Quick start
 
-## Contents
-- [Features](#features)
-- [Install](#install)
-- [If Google Play Protect blocks the install](#if-google-play-protect-blocks-the-install)
-- [First-time setup (2 minutes)](#first-time-setup-2-minutes)
-- [How to use](#how-to-use)
-- [Step types](#step-types)
-- [Keyboard input (optional)](#keyboard-input-optional)
-- [Limitations](#limitations)
-- [Troubleshooting](#troubleshooting)
-- [Privacy and permissions](#privacy-and-permissions)
-- [Build from source](#build-from-source)
-- [Publishing a release (maintainers)](#publishing-a-release-maintainers)
-- [Project structure](#project-structure)
-- [Contributing](#contributing) / [License](#license)
+1. Download `AutoStep-vX.Y.Z.apk` from [Releases](https://github.com/Kijanggoreng/AutoStep/releases) and install it (Android 8.0+).
+2. Turn on the **AutoStep accessibility service** (see [setup](#first-time-setup-2-minutes)).
+3. Tap **+ Steps** on the floating panel, record your taps, press **Run**.
 
 ---
 
@@ -288,12 +294,25 @@ with increasing `repeatCount`, then UP).
 ---
 
 ## Contributing
-Issues and pull requests are welcome - see [CONTRIBUTING.md](CONTRIBUTING.md).
+
+Issues and pull requests are welcome, see [CONTRIBUTING.md](CONTRIBUTING.md). Contributions are licensed under Apache 2.0.
+
+## Donation
+
+AutoStep is free. If you would like to donate:
+
+**BTC** (native Bitcoin network only, **not** BEP-20 / ERC-20 / TRC-20)
+
+```
+bc1q9p4yswx3zu2tl3mhq45p3y9kdt6vrrdsw54mv6
+```
 
 ## License
-[MIT](LICENSE). AutoStep is not affiliated with or endorsed by Google. "Play Protect" and "Android" are trademarks of
-Google LLC.
+
+[Apache License 2.0](LICENSE) © 2026 Kijanggoreng. See [NOTICE](NOTICE).
+AutoStep is not affiliated with or endorsed by Google. "Android" and "Play Protect" are trademarks of Google LLC.
 
 ## Credits / inspiration
+
 Open-source autoclickers and docs that informed the design: eci99/Clicker, Kiyoscripts/CosmoClicker, ryanuo/mdot,
 kemw/android-mouse-cursor, and the Android "Create an input method" documentation.

@@ -8,5 +8,7 @@ Thanks for helping! Quick guide:
 4. Keep the app dependency-light: no network permission, no analytics, no tracking. PRs adding these will not be merged.
 5. Update `README.md` / `CHANGELOG.md` if behaviour changes, then open a pull request.
 
+By contributing you agree that your work is licensed under Apache 2.0 (see LICENSE).
+
 See `CLAUDE.md` for an architecture tour (also useful for humans).
 Bug reports: use the template and paste the text from the in-app crash screen if there was one.

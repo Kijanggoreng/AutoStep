@@ -1,5 +1,8 @@
 # Changelog
 
+## Unreleased
+- Relicensed from MIT to Apache 2.0. New README, banner and UI preview.
+
 ## 1.1.0
 - Floating panel can now add Key, Type text and Wait steps without opening the app (form shown on top of your game).
 - Floating panel: Undo last step, step counter, clearer labels.

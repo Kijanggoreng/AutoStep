@@ -1,5 +1,7 @@
 # CLAUDE.md - AutoStep
 
+> **Read `LICENSE` (Apache 2.0) and `NOTICE` before copying, editing or redistributing anything.**
+
 Android macro/auto-clicker app. Kotlin, **no XML layouts** (all UI is built in code), no Compose,
 only `androidx.core:core-ktx`. minSdk 26, targetSdk/compileSdk 34, AGP 8.5.2, Kotlin 1.9.24, JDK 17.
 
